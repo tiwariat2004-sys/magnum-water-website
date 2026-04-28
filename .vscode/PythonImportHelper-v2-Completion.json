@@ -1,0 +1,227 @@
+[
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "adding",
+        "description": "adding",
+        "peekOfCode": "data = {\n    \"Name\": [\"Amit\",\"None\",\"Prateek\",\"Shivam\",\"Rahul\",\"Ved\",\"Sanjay\",\"Pavan\"],\n    \"Age\": [18,None,32,36,24,26,28,35],\n    \"Salary\": [45000,None,60000,50000,40000,70000,80000,55000],\n    \"Performence_score\": [58,None,69,87,86,89,96,69]\n}\ndf = dk.DataFrame(data)\nprint(df)",
+        "detail": "adding",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "adding",
+        "description": "adding",
+        "peekOfCode": "df = dk.DataFrame(data)\nprint(df)",
+        "detail": "adding",
+        "documentation": {}
+    },
+    {
+        "label": "df_region1",
+        "kind": 5,
+        "importPath": "concat",
+        "description": "concat",
+        "peekOfCode": "df_region1 = pd.DataFrame({\n    \"Customer_id\": [1,2],\n    \"Name\": [\"Amit\", \"Rahul\"]\n})\ndf_Region2 = pd.DataFrame({\n    \"Customer_id\": [3,4],\n    \"Name\": [\"Ved\", \"Prateek\"]\n})\ndf_concat = pd.concat([df_region1 , df_Region2] , axis=0 , ignore_index=True)\nprint(df_concat)",
+        "detail": "concat",
+        "documentation": {}
+    },
+    {
+        "label": "df_Region2",
+        "kind": 5,
+        "importPath": "concat",
+        "description": "concat",
+        "peekOfCode": "df_Region2 = pd.DataFrame({\n    \"Customer_id\": [3,4],\n    \"Name\": [\"Ved\", \"Prateek\"]\n})\ndf_concat = pd.concat([df_region1 , df_Region2] , axis=0 , ignore_index=True)\nprint(df_concat)",
+        "detail": "concat",
+        "documentation": {}
+    },
+    {
+        "label": "df_concat",
+        "kind": 5,
+        "importPath": "concat",
+        "description": "concat",
+        "peekOfCode": "df_concat = pd.concat([df_region1 , df_Region2] , axis=0 , ignore_index=True)\nprint(df_concat)",
+        "detail": "concat",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "groupby_example",
+        "description": "groupby_example",
+        "peekOfCode": "data = {\n    \"Name\": [\"Amit\", \"Ved\" , \"prateek\" , \"Bobby\" , \"Shivam\" , \"Rahul\"],\n    \"Age\": [25,35,24,35,35,24],\n    \"Salary\": [50000,60000,54000,74000,48000,52000]\n}\ndf = pk.DataFrame(data)\ngroup = df.groupby([\"Age\" , \"Name\"])[\"Salary\"].sum()\nprint(group)",
+        "detail": "groupby_example",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "groupby_example",
+        "description": "groupby_example",
+        "peekOfCode": "df = pk.DataFrame(data)\ngroup = df.groupby([\"Age\" , \"Name\"])[\"Salary\"].sum()\nprint(group)",
+        "detail": "groupby_example",
+        "documentation": {}
+    },
+    {
+        "label": "group",
+        "kind": 5,
+        "importPath": "groupby_example",
+        "description": "groupby_example",
+        "peekOfCode": "group = df.groupby([\"Age\" , \"Name\"])[\"Salary\"].sum()\nprint(group)",
+        "detail": "groupby_example",
+        "documentation": {}
+    },
+    {
+        "label": "df_coustomer",
+        "kind": 5,
+        "importPath": "merging",
+        "description": "merging",
+        "peekOfCode": "df_coustomer = pd.DataFrame({\n    \"Coustomer_id\": [1,2,3],\n    \"Name\": [\"Amit\",\"Ved\",\"Prateek\"],\n})\ndf_order = pd.DataFrame({\n    \"Coustomer_id\": [1,2,4],\n    \"OrderAmount\": [500,600,700]\n})\ndf_merged = pd.merge(df_coustomer , df_order , on=(\"Coustomer_id\") , how=\"right\")\nprint(df_merged)",
+        "detail": "merging",
+        "documentation": {}
+    },
+    {
+        "label": "df_order",
+        "kind": 5,
+        "importPath": "merging",
+        "description": "merging",
+        "peekOfCode": "df_order = pd.DataFrame({\n    \"Coustomer_id\": [1,2,4],\n    \"OrderAmount\": [500,600,700]\n})\ndf_merged = pd.merge(df_coustomer , df_order , on=(\"Coustomer_id\") , how=\"right\")\nprint(df_merged)",
+        "detail": "merging",
+        "documentation": {}
+    },
+    {
+        "label": "df_merged",
+        "kind": 5,
+        "importPath": "merging",
+        "description": "merging",
+        "peekOfCode": "df_merged = pd.merge(df_coustomer , df_order , on=(\"Coustomer_id\") , how=\"right\")\nprint(df_merged)",
+        "detail": "merging",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "new",
+        "description": "new",
+        "peekOfCode": "df = pd.read_csv(\"sales_data_sample.csv\" , encoding=\"latin1\")\ndf.drop(columns= \"SALES\" , inplace=True)\nprint(df)\n#print(df.isnull())\ndf.loc[1,\"STATE\"] = \"Rewa\"\ndf.loc[2,\"STATE\"] = \"Satna\"\nprint(df.isnull())\ndf.to_csv(\"file.csv\")",
+        "detail": "new",
+        "documentation": {}
+    },
+    {
+        "label": "df.loc[1,\"STATE\"]",
+        "kind": 5,
+        "importPath": "new",
+        "description": "new",
+        "peekOfCode": "df.loc[1,\"STATE\"] = \"Rewa\"\ndf.loc[2,\"STATE\"] = \"Satna\"\nprint(df.isnull())\ndf.to_csv(\"file.csv\")",
+        "detail": "new",
+        "documentation": {}
+    },
+    {
+        "label": "df.loc[2,\"STATE\"]",
+        "kind": 5,
+        "importPath": "new",
+        "description": "new",
+        "peekOfCode": "df.loc[2,\"STATE\"] = \"Satna\"\nprint(df.isnull())\ndf.to_csv(\"file.csv\")",
+        "detail": "new",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "rows",
+        "description": "rows",
+        "peekOfCode": "data = {\n    \"Name\": [\"Amit\",\"Raj\",\"Prateek\",\"Shivam\",\"Rahul\",\"Ved\",\"Sanjay\",\"Pavan\"],\n    \"Age\": [18,25,32,36,24,26,28,35],\n    \"Salary\": [45000,36000,60000,50000,40000,70000,80000,55000],\n    \"Performence_score\": [58,85,69,87,86,89,96,69]\n}\ndf = pd.DataFrame(data)\nfiltered = df[df[\"Salary\"] >= 50000]\nprint(filtered)\nprint(\"Employe list age >30 + slary >50000\")",
+        "detail": "rows",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "rows",
+        "description": "rows",
+        "peekOfCode": "df = pd.DataFrame(data)\nfiltered = df[df[\"Salary\"] >= 50000]\nprint(filtered)\nprint(\"Employe list age >30 + slary >50000\")\nfiltered_row = df[(df[\"Age\"] >= 30) & (df[\"Salary\"] >= 50000)]\nprint(filtered_row)\nfiltered_or = df[(df[\"Age\"] > 30) | (df[\"Performence_score\"] > 90)]\nprint(\"employe where age is 30> and Performence_score > 90\")\nprint(filtered_or)",
+        "detail": "rows",
+        "documentation": {}
+    },
+    {
+        "label": "filtered",
+        "kind": 5,
+        "importPath": "rows",
+        "description": "rows",
+        "peekOfCode": "filtered = df[df[\"Salary\"] >= 50000]\nprint(filtered)\nprint(\"Employe list age >30 + slary >50000\")\nfiltered_row = df[(df[\"Age\"] >= 30) & (df[\"Salary\"] >= 50000)]\nprint(filtered_row)\nfiltered_or = df[(df[\"Age\"] > 30) | (df[\"Performence_score\"] > 90)]\nprint(\"employe where age is 30> and Performence_score > 90\")\nprint(filtered_or)",
+        "detail": "rows",
+        "documentation": {}
+    },
+    {
+        "label": "filtered_row",
+        "kind": 5,
+        "importPath": "rows",
+        "description": "rows",
+        "peekOfCode": "filtered_row = df[(df[\"Age\"] >= 30) & (df[\"Salary\"] >= 50000)]\nprint(filtered_row)\nfiltered_or = df[(df[\"Age\"] > 30) | (df[\"Performence_score\"] > 90)]\nprint(\"employe where age is 30> and Performence_score > 90\")\nprint(filtered_or)",
+        "detail": "rows",
+        "documentation": {}
+    },
+    {
+        "label": "filtered_or",
+        "kind": 5,
+        "importPath": "rows",
+        "description": "rows",
+        "peekOfCode": "filtered_or = df[(df[\"Age\"] > 30) | (df[\"Performence_score\"] > 90)]\nprint(\"employe where age is 30> and Performence_score > 90\")\nprint(filtered_or)",
+        "detail": "rows",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "shorting",
+        "description": "shorting",
+        "peekOfCode": "data = {\n    \"Name\": [\"Amit\", \"Ved\" , \"prateek\" , \"Bobby\"],\n    \"Age\": [25,32,26,35],\n    \"Salary\": [10000,20012,44510,54201]\n}\ndf = pk.DataFrame(data)\ndf.sort_values(by=[\"Name\" , \"Age\"] ,ascending=True , inplace=True)\nprint(df)\navg_salary = df[\"Salary\"].min()\nprint(\"Average Salary is : \" , avg_salary)",
+        "detail": "shorting",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "shorting",
+        "description": "shorting",
+        "peekOfCode": "df = pk.DataFrame(data)\ndf.sort_values(by=[\"Name\" , \"Age\"] ,ascending=True , inplace=True)\nprint(df)\navg_salary = df[\"Salary\"].min()\nprint(\"Average Salary is : \" , avg_salary)",
+        "detail": "shorting",
+        "documentation": {}
+    },
+    {
+        "label": "avg_salary",
+        "kind": 5,
+        "importPath": "shorting",
+        "description": "shorting",
+        "peekOfCode": "avg_salary = df[\"Salary\"].min()\nprint(\"Average Salary is : \" , avg_salary)",
+        "detail": "shorting",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "updating",
+        "description": "updating",
+        "peekOfCode": "data = {\n    \"Name\": [\"Amit\",\"Raj\",\"Prateek\",\"Shivam\",\"Rahul\",\"Ved\",\"Sanjay\",\"Pavan\"],\n    \"Age\": [18,25,32,36,24,26,28,35],\n    \"Salary\": [45000,36000,60000,50000,40000,70000,80000,55000],\n    \"Performence_score\": [58,85,69,87,86,89,96,69]\n}\ndf = pd.DataFrame(data)\nprint(df)\ndf.drop([1,3,4] , inplace=True)\nprint(df)",
+        "detail": "updating",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "updating",
+        "description": "updating",
+        "peekOfCode": "df = pd.DataFrame(data)\nprint(df)\ndf.drop([1,3,4] , inplace=True)\nprint(df)\ndf.drop(columns=\"Name\" , inplace=True)\nprint(df)",
+        "detail": "updating",
+        "documentation": {}
+    }
+]

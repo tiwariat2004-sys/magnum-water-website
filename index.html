@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magnum Water Plant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Magnum Water Plant</h1>
+      <p>Shuddh, healthy, aur reliable mineral water delivery for your home aur business.</p>
+      <a href="#order" class="btn btn-primary">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="features" id="features">
+      <div class="section-head">
+        <h2>Features</h2>
+        <p>Magnum water plant se aapko milta hai:</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>RO Purification</h3>
+          <p>Advanced RO filtration for pure drinking water, contaminants free.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Mineral Balance</h3>
+          <p>Balanced minerals, taste aur health dono ka dhyan rakha jata hai.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Regular Delivery</h3>
+          <p>Home delivery schedule karein weekly ya monthly; timely refill guarantee.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Quality Testing</h3>
+          <p>Har batch ka quality check; certified safe aur hygienic supply.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="about-text">
+        <h2>Why Choose Magnum?</h2>
+        <p>Magnum Water Plant aapko shuddh aur trusted water solutions deta hai. Humari services mein superior purification, convenient delivery, aur friendly customer support shamil hain.</p>
+      </div>
+      <div class="about-image">
+        <div class="image-placeholder">Magnum Water Plant Image</div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="section-head">
+        <h2>Price List</h2>
+        <p>Magnum ke popular products ke liye price list.</p>
+      </div>
+      <div class="pricing-table-wrapper">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Quantity</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>20L Bottle</td>
+              <td>1 bottle</td>
+              <td>₹50</td>
+            </tr>
+            <tr>
+              <td>1L Bottle</td>
+              <td>1 bottle</td>
+              <td>₹25</td>
+            </tr>
+            <tr>
+              <td>Custom Package</td>
+              <td>Mix & match</td>
+              <td>Starts at ₹90</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-head">
+        <h2>Contact Details</h2>
+        <p>Magnum se order aur customer support ke liye seedha sampark karein.</p>
+      </div>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3>Phone</h3>
+          <p>+91 12345 67890</p>
+        </article>
+        <article class="contact-card">
+          <h3>Email</h3>
+          <p>info@magnumwater.com</p>
+        </article>
+        <article class="contact-card">
+          <h3>WhatsApp</h3>
+          <p><a href="https://wa.me/911234567890?text=Hello%20Magnum%20Water%20Plant" target="_blank">Chat on WhatsApp</a></p>
+        </article>
+        <article class="contact-card">
+          <h3>Address</h3>
+          <p>Magnum Water Plant, Main Road, City Center, India</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="section-head">
+        <h2>Place Your Order</h2>
+        <p>Form bhar ke apna order submit karein. Hum aapse jald contact karenge.</p>
+      </div>
+      <form id="orderForm" class="order-form">
+        <label>
+          Naam
+          <input type="text" name="name" placeholder="Aapka poora naam" required />
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" name="phone" placeholder="9876543210" pattern="[0-9]{10}" required />
+        </label>
+        <label>
+          Address
+          <textarea name="address" rows="3" placeholder="Delivery address" required></textarea>
+        </label>
+        <label>
+          Product
+          <select name="product" required>
+            <option value="">Choose product</option>
+            <option value="20_ltr_bottle">20L Bottle</option>
+            <option value="1_ltr_bottle">1L Bottle</option>
+            <option value="custom_package">Custom Package</option>
+          </select>
+        </label>
+        <label>
+          Quantity
+          <input type="number" name="quantity" min="1" value="1" required />
+        </label>
+        <button type="submit" class="btn btn-secondary">Submit Order</button>
+        <button type="button" id="whatsappOrderButton" class="btn btn-primary">Order via WhatsApp</button>
+        <p id="orderMessage" class="order-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Magnum Water Plant | Order line: +91 12345 67890 | Trusted water delivery near you</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
